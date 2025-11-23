@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuantAlpha Terminal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              bg: {
+                main: '#efede8', // Warm Linen/Stone (Darker than before)
+                card: '#fcfbf9', // Off-white (Paper)
+                hover: '#e7e5e4', // Stone 200
+                subtle: '#d6d3d1', // Stone 300
+              },
+              text: {
+                primary: '#292524', // Stone 800 (Softer than black)
+                secondary: '#57534e', // Stone 600
+                muted: '#a8a29e', // Stone 400
+              },
+              tech: {
+                cyan: '#0e7490', // Cyan 700 (Readable on light)
+                purple: '#7e22ce', // Purple 700
+                accent: '#0284c7', // Sky 600
+              },
+              trade: {
+                long: '#15803d', // Green 700
+                short: '#b91c1c', // Red 700
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(68, 64, 60, 0.08)', // Warm shadow
+              'card': '0 1px 3px rgba(68, 64, 60, 0.05), 0 1px 2px rgba(68, 64, 60, 0.1)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #efede8;
+        color: #292524;
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      /* Custom scrollbar for light terminal feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d6d3d1; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a8a29e; 
+      }
+      
+      /* Glassmorphism utilities for Warm Mode */
+      .glass {
+        background: rgba(252, 251, 249, 0.90); /* Warm off-white glass */
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(68, 64, 60, 0.05);
+      }
+      
+      .glass-panel {
+        background: #fcfbf9;
+        border: 1px solid #e7e5e4; 
+        box-shadow: 0 4px 6px -1px rgba(68, 64, 60, 0.02);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

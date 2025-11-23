@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QuantAlpha - Crypto Futures Analyzer",
+  "description": "A real-time quantitative analysis tool for Binance Futures, utilizing Gemini AI to analyze market structure, whale positioning, and risk/reward ratios for short-term trading strategies.",
+  "requestFramePermissions": []
+}
